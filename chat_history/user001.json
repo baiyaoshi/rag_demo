@@ -1,0 +1,77 @@
+[
+  {
+    "type": "human",
+    "data": {
+      "content": "推荐动画",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "根据你提供的资料，以下是一部推荐的动画：\n\n**《机巧少女不会受伤》**（机巧少女√）\n\n这是一部融合了奇幻、战斗与校园元素的作品，剧情围绕拥有特殊能力的“机巧少女”展开，节奏紧凑，设定独特。如果你喜欢带有神秘感和动作场面的动画，这部会是不错的选择。\n\n如需更多推荐，也可以告诉我你喜欢的类型！",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": null,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "推荐动画",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "根据你提供的资料，推荐以下动画：\n\n**《机巧少女不会受伤》**（对应条目：机巧少女√）\n\n这是一部结合了奇幻、战斗与学园元素的作品，讲述拥有特殊人偶“机巧少女”的少年卷入激烈战斗的故事，设定新颖、节奏明快。\n\n如果你对其他类型感兴趣（如科幻、悬疑、日常等），也可以告诉我，我可以从更广的范围为你推荐！",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": null,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "你给我推荐过什么",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "我之前给你推荐过：\n\n**《机巧少女不会受伤》**（对应你资料中的“机巧少女√”）\n\n这是一部融合奇幻、战斗与校园元素的动画，主角与拥有强大力量的“机巧少女”一同卷入纷争，设定独特、节奏紧凑。\n\n如果你希望换类型或再推荐别的，随时告诉我！",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": null,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  }
+]
